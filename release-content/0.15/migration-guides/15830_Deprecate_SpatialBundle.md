@@ -9,5 +9,5 @@ commands.spawn(SpatialBundle::default());
 after:
 
 ```rust
-commands.spawn((Transform::default(), Visibility::default());
+commands.spawn((Transform::default(), Visibility::default()));
 ```
